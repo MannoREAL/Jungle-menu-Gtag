@@ -1,4 +1,4 @@
-# 🌴 Jungle Menu v5.6
+# 🌴 Jungle Menu
 
 ## Screenshots
 
