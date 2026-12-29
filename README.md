@@ -4,7 +4,7 @@
 
 ![Jungle Menu](Screenshot%202026-12-29%20131305.png)
 
-**A Gorilla Tag PC mod menu made for fun and modded gameplay.**
+**Best gtag mod menu for PCVR and Walksim!.**
 
 Welcome to Jungle Menu! Explore its features, check compatibility, and find installation information below.
 
