@@ -47,6 +47,10 @@ Check the release notes before installing.
 
 Bugs & Feedback
 
+## Screenshots
+
+![Jungle Menu](Screenshot%202026-12-29%20131305.png)
+
 If you find a bug, report it to the project maintainer with:
 - Jungle Menu version
 - What happened
