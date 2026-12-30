@@ -36,7 +36,7 @@ Compatibility may change between releases.
 
 Download
 
-**Latest release: Jungle Menu v5.6**
+**Latest release**
 
 [Download Jungle Menu](https://github.com/MannoREAL/Jungle-menu-Gtag)
 
