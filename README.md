@@ -38,7 +38,7 @@ Download
 
 **Latest release**
 
-[Download Jungle Menu](https://github.com/MannoREAL/Jungle-menu-Gtag)
+[Download Jungle Menu](https://github.com/MannoREAL/Jungle-menu-Gtag/releases)
 
 Check the release notes before installing.
 
